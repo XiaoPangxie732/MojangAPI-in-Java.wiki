@@ -18,5 +18,15 @@ Server status are in the `StatusType` enumeration.
 ***
 ## 方法 Methods
 ```java
-public StatusType getStatus(StatusServer server) throws NullPointerException
+public StatusType getStatus(StatusServer server) throws NullPointerException;
+public String getAllStatus(boolean store);
+public String getAllStatus();
+public void refresh();
 ```
+1. getStatus(StatusServer)用于获取单个服务器的状态。  
+getStatus(StatusServer) Used to get the status of a single server.
+1. getAllStatus(boolean)用于获取所有服务器状态并以properties的格式返回，当`store`为`true`时会将输出保存到桌面。  getAllStatus(boolean) Used to get all server status and return in the properties format. When the `store` is `true`, the output will be saved to the desktop.
+1. getAllStatus()用于获取所有服务器状态并以properties的格式返回。  
+getAllStatus(boolean) Used to get all server status and return in the properties format.
+1. refresh()用于刷新服务器的状态。  
+refresh() Used to refresh server status.
