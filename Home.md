@@ -11,4 +11,4 @@ Table of Contents 目录:
 * Related Operation of Player UUID 玩家UUID相关操作
 * Related Operation of Player Skin 玩家皮肤相关操作
 * Get Sale Statistics 获取销售统计
-* Get Blocked Servers 获取所有被阻挡服务器(待验证,此条以英文为主)
+* [Get Blocked Servers 获取所有被阻挡服务器(待验证,此条以英文为主)](https://github.com/XiaoPangxie732/MojangAPI-in-Java/wiki/Get-Blocked-Servers)
