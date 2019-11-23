@@ -1,6 +1,9 @@
 Welcome to the MojangAPI-in-Java wiki!  
 欢迎来到MojangAPI-in-Java wiki!
 
+**你可以帮助我们来完善页面。**  
+**You can help us to improve the pages.**
+
 You can submit a better translation to this wiki(the wiki original language is Chinese).
 
 Table of Contents 目录:  
