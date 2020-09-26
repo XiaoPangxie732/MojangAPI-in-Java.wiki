@@ -15,4 +15,4 @@ Table of Contents 目录:
 * Related operation of player skin 玩家皮肤相关操作
   * Security question&answer 安全问题&回答
 * Get sale statistics 获取销售统计
-* [Get blocked servers 获取所有被阻挡服务器(待验证,此条以英文为主)](https://github.com/XiaoPangxie732/MojangAPI-in-Java/wiki/Get-Blocked-Servers)
+* [Get blocked servers 获取所有黑名单服务器](https://github.com/XiaoPangxie732/MojangAPI-in-Java/wiki/Get-Blocked-Servers)
